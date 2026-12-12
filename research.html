@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Research on lifelong robot learning, reinforcement learning, optimal control and pretrained robotic policies."><title>Research | Joseph Kelliher</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="style.css"><script src="script.js"></script></head>
+<body><a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html">Joseph Kelliher</a><nav class="nav" aria-label="Main navigation"><a href="index.html">About</a><a href="research.html" aria-current="page">Research</a><a href="assets/cv.pdf">CV</a><button type="button" class="theme-button" data-theme-toggle aria-label="Switch colour theme"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg></button></nav></div></header>
+<main id="main" class="wrap research-page research-portfolio" aria-label="Research">
+  <section class="section current-research" aria-labelledby="current-heading">
+    <h1 id="current-heading">Current Research</h1>
+    <article class="current-work">
+      <h2 class="work-title">Task-Similarity-Guided Adaptation of Lifelong VLA Models</h2>
+      <p class="project-meta">Ongoing PhD research · Lifelong robot learning</p>
+      <p>My current research investigates how previously acquired task knowledge can facilitate sample-efficient adaptation of vision-language-action (VLA) models to new robotic manipulation tasks. I explore task-similarity estimation and the composition of previously learned low-rank adapters as a mechanism for knowledge transfer.</p>
+      <p>Preliminary experiments indicate positive results for both task-similarity-guided composition of low-rank adapters and their forward transfer to unseen tasks. Broader evaluation must now take place across full task streams.</p>
+      <figure class="research-media transfer-media">
+        <div class="figure-shell research-media-shell has-image">
+          <img src="assets/transfer-results.png" width="2048" height="1062" alt="Early adaptation success rates over training steps. Similarity-guided selection reaches non-zero success earlier and achieves higher plotted success rates than uniform sampling from step 25 onwards.">
+        </div>
+        <figcaption>Encouraging early-stage results: similarity-guided selection shows faster early adaptation than uniform sampling in this preliminary experiment.</figcaption>
+      </figure>
+    </article>
+  </section>
+
+  <section class="section research-outputs" aria-labelledby="outputs-heading">
+    <h2 id="outputs-heading">Selected Research Outputs</h2>
+    <article class="project output-entry">
+      <h3>Knowledge-Conditioned Rapid Adaptation for Lifelong Vision-Language-Action Models</h3>
+      <p class="project-meta">CoLLAs 2026 · Non-archival workshop paper</p>
+      <p>An earlier method proposal exploring knowledge-conditioned meta-initialisation for rapid adaptation of pretrained robotic policies. This work helped motivate my current investigation of task-similarity-guided adapter composition.</p>
+    </article>
+    <article class="project output-entry">
+      <h3>Diagnosing Forgetting in Continual Learning</h3>
+      <p class="project-meta">Collaborative research · Manuscript in preparation</p>
+      <p>This work investigates the sources of performance degradation in continual learning by comparing sequential learners with task-specific models and models jointly retrained on pooled task data. It examines how task distributions, model choice and training budget influence the interpretation of forgetting.</p>
+    </article>
+  </section>
+
+  <section class="section independent-projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading">Independent Projects</h2>
+    <article class="project">
+      <h3>Deep Reinforcement Learning for Continuous Control</h3>
+      <p class="project-meta">PPO · SAC · MuJoCo</p>
+      <p>Implemented and compared PPO and SAC on Ant-v4 and Humanoid-v4, using hyperparameter sweeps and three-seed comparisons to investigate sample efficiency, learning behaviour and wall-clock performance. Additional implementations include Q-learning, dynamic programming, DQN and DDPG.</p>
+    </article>
+    <article class="project">
+      <h3>Model-Based Optimal Control</h3>
+      <p class="project-meta">iLQR · MPC · Gymnasium</p>
+      <p>Implemented iterative linear quadratic regulator (iLQR) trajectory optimisation and receding-horizon model predictive control (MPC) for CartPole, exploring model-based optimisation and feedback control.</p>
+    </article>
+    <article class="project">
+      <h3>Pretrained Robotic Policy Robustness</h3>
+      <p class="project-meta">IsaacLab · OpenVLA · Octo</p>
+      <p>Created custom simulation scenes and integrated pretrained OpenVLA and Octo policies into the rollout loop to investigate policy robustness under environmental perturbations.</p>
+    </article>
+  </section>
+</main><footer class="site-footer"><div class="wrap footer-inner"><span>© 2026 Joseph Kelliher</span><a href="mailto:joeykelliher.professional@gmail.com">Get in touch ↗</a></div></footer></body></html>
